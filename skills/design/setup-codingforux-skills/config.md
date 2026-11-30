@@ -17,7 +17,7 @@ How the UX skills find this product's design files and Figma files.
   - <name>: `<file key>` (<link>)
 - **Design files go in**: one of
   - a project folder: `<project id>` (<link>). Each brief gets a new file here, named after the brief.
-  - a product file: `<file key>` (<link>). Each brief gets its own pages in it.
+  - a product file: `<file key>` (<link>). Each brief's pages go in it, placed by the File organization section of `FIGMA_STANDARDS.md`.
 
 ## In this folder
 

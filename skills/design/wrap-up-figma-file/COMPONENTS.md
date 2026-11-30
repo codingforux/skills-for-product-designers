@@ -17,7 +17,7 @@ Before building anything new, look for a **home** in what exists, in this order:
 2. A library component missing a variant or property: a **library proposal** for its owner.
 3. A local component in this file: add the variant or property to it.
 
-Build a new component only when none fits, **local** to this file. It becomes a library proposal only when other teams or product areas need it too.
+Build a new component only when none fits, **local** to this file. It becomes a library proposal only when other teams or product areas need it too. A local main lives on its seam's 🧩 page, or on `🧩 Shared components` once a second seam uses it; a main nothing uses any more moves to `🗄️ Archive / Retired components`.
 
 ## Detached instances
 

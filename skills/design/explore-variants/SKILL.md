@@ -23,7 +23,7 @@ Write the plan in one line, as a text note at the top of the variants page:
 
 Variants are much easier to judge when they butt up against the rest of the flow: the real header, real copy, real density. A frame on an empty page hides problems a populated one would expose.
 
-Make a new page in the same file named `Variants / <frame name>`. Duplicate the original frame onto it, plus its neighbours in the flow when they help the comparison. Never edit the original. Build from a blank frame only when there is nothing to start from.
+Make a new page in the same file named `<Seam> / <Flow> variants`, placed in the seam's divider section as File organization in `FIGMA_STANDARDS.md` says. Duplicate the original frame onto it, plus its neighbours in the flow when they help the comparison. Never edit the original. Build from a blank frame only when there is nothing to start from.
 
 ### 3. Generate radically different variants
 
@@ -45,7 +45,8 @@ Once a variant has won:
 
 - Fold the winner into the original frame, so the frame the ticket links to stays the real one. If the user would rather keep the variant frame itself, comment its link on the ticket instead: the latest frame link on a ticket is the one other agents use.
 - Comment on the ticket which variant won and why.
-- Rename the variants page `Archive / Variants / <frame name>` and leave it in the file. It is the primary source for the decision, kept out of the way. Don't delete it.
+- Move the losing variants to `🗄️ Archive / <Seam>`, in a section named after the question, with one line on why each lost, then remove the empty variants page. The archive is the primary source for the decision, so keep the reason.
+- A losing idea the user wants to keep for later goes to `💡 <Seam> / Future state` instead, labelled with why and when it might ship.
 
 ## Anti-patterns
 

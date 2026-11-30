@@ -37,7 +37,7 @@ The inventory and the plan are working files for this run only: they go stale as
 
 1. **Load the playbooks.** Call the Skill tool with "figma-mcp". Read the UX folder config, `FIGMA_STANDARDS.md`, the glossary and the design system docs; if the config is missing, tell the user to run `/setup-codingforux-skills`.
 
-2. **Get the file and the story.** Ask for the Figma file link and the briefs it delivered. Ask what shipped, and what was explored and dropped: the file can't tell you which. Ask where this team keeps components for this part of the product, unless the config or design system docs say. Done when you know the file, its briefs, which flows shipped, and where new components go.
+2. **Get the file and the story.** Ask for the Figma file link and the briefs it delivered. Ask what shipped, what was explored and dropped, and what was deferred for later: the file can't tell you which. Ask where this team keeps components for this part of the product, unless the config or design system docs say. Done when you know the file, its briefs, which flows shipped, what was dropped and deferred, and where new components go.
 
 3. **Pick the models and the read path.**
    - **Models**: ask the user which model to use for each subagent type: inventory, tidy, build, pattern and check agents. Recommend a fast model for inventory and check agents, which read and summarise, and the most capable one for build agents, which make the component decisions in Figma. Use what they pick for the whole run.
@@ -55,10 +55,10 @@ The inventory and the plan are working files for this run only: they go stale as
 
    Done when every page's inventory file exists and every top-level frame is in one.
 
-5. **Find the seams.** Read [FILE-STRUCTURE.md](FILE-STRUCTURE.md) and the inventory files. A **seam** is where the shipped work splits into pages: by flow, by product area (each page of a dashboard), by platform, or a mix. Show the user two or three candidates, each with the pages it makes and what lands on each, recommending one. Done when the user has chosen.
+5. **Check the seams.** Read [FILE-STRUCTURE.md](FILE-STRUCTURE.md), the File organization section of `FIGMA_STANDARDS.md`, and the inventory files. A file built under File organization already has its seams: show the user its page list against the layout, with each page that drifted and its fix. When the file has no seams yet, or they no longer fit what shipped, show two or three candidates instead (by flow, by product area, by platform, or a mix), each with the pages it makes and what lands on each, recommending one. Done when the user has confirmed or chosen the seams.
 
 6. **Plan.** Read [COMPONENTS.md](COMPONENTS.md). Write the wrap-up plan to `plan.md` in the scratch folder, giving every entry an id:
-   - **Tidy**: the pages along the chosen seams, then every move, rename, archive and status change, by node id.
+   - **Tidy**: the pages in the File organization layout, then every move, rename, archive, future-state move and status change, by node id.
    - **Components**: one entry per candidate: the evidence (where it occurs, how often, node ids), the verdict from COMPONENTS.md (reattach, swap to an existing component, extend one, extract a new one, propose to the library, leave), and for each component to build, its API (variants, properties, slots, nested components, name), its home (its seam's components page, or `🧩 Shared components`), and the components it nests.
    - **Patterns**: one entry per pattern: the problem it solves, where it occurs, the version that wins and why, the screens that solve it differently and whether to align them, the components it's made of, and whether its shell is built as a Figma component (then the shell also gets an entry under Components).
 
