@@ -96,6 +96,8 @@ On **yes**, write them as-is. Only if the user says no, usually because their tr
 
 If exploration found existing rules or a glossary, propose **import**: rewrite them into the starter's shape, keeping every rule and term, and leave the original where it is. Otherwise propose the **starters** as they are; the user fills them in as rules and words come up.
 
+The starter's File organization section is the page layout every design file uses from its first page. When the team already lays out its files another way (an existing product file, or imported rules), show the difference and ask which to keep; write their layout into that section if they keep theirs.
+
 Either way, ask for the default breakpoints, which most products keep the same from one project to the next. Propose any that exploration found (in code, the library or existing rules); otherwise recommend **mobile 375, tablet 768, desktop 1440**. Write them into the Layout section of `FIGMA_STANDARDS.md`.
 
 **Section F: Personas.**

@@ -18,12 +18,12 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 
 1. Read the brief and its tickets. Read enough to understand the task graph.
 
-2. Call the Skill tool with "figma-mcp" before your first Figma call. Find the Figma file to design in: the one already linked on the brief, if any; else a file the user points you to; otherwise, where the UX folder config says design files go: a new file named after the brief, created through the Figma MCP in the project folder, or the product file. Comment its link on the brief. Then make one page per ticket in it, named after the ticket, so UX agents never write to the same frames.
+2. Call the Skill tool with "figma-mcp" before your first Figma call. Find the Figma file to design in: the one already linked on the brief, if any; else a file the user points you to; otherwise, where the UX folder config says design files go: a new file named after the brief, created through the Figma MCP in the project folder, or the product file. Comment its link on the brief. Read the File organization section of `FIGMA_STANDARDS.md`; a new file starts with its cover and dividers. Then make one **working page** per ticket, named after the ticket and placed in the seam's divider section, so UX agents never write to the same frames.
 
 3. Find the **current pass**: the latest pass with a ticket that is labelled or closed. Tickets with no Pass section, published before passes existed, make two passes: the happy path ticket (the one the others are blocked by) alone, then the rest.
    - **No ticket labelled yet** → open pass 1.
    - **Tickets labelled `ready-for-ux-agent`** → step 4.
-   - **Every agent ticket designed** (`ready-for-designer-review` or closed) → the pass is with the user, and this run is their **go**: open the next pass and carry on from step 4. After the last pass, tell the user the brief is designed.
+   - **Every agent ticket designed** (`ready-for-designer-review` or closed) → the pass is with the user, and this run is their **go**: open the next pass and carry on from step 4. After the last pass, go to step 8.
 
    To **open** a pass, label each of its tickets `ready-for-ux-agent`, or `ready-for-designer` when its Pass section says human.
 
@@ -34,3 +34,10 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 6. Once every agent ticket in the current pass is designed, call the Skill tool with "ux-review" on the pass, passing the frame links from its tickets. Fix every hard violation in a single **UX agent**, and re-run the review until it reports none.
 
 7. Hand the user the pass's frame links and the judgement calls to review, like a pull request, then **stop**. List any `ready-for-designer` tickets still open and what they block, and name the tickets the next pass holds. The user reviews, explores variations if they want (the explore-variants skill), closes each ticket they approve, and gives the go: saying go in this session, or running `/implement-ux-brief` again, takes you back to step 3. A ticket they leave open keeps blocking its dependents. Figma's version history is the record: write no findings file.
+
+8. **Fold** the working pages into the file's layout, once the user has approved the last pass. In one **UX agent**, following File organization in `FIGMA_STANDARDS.md`:
+   - Move each ticket's frames onto its `<Seam> / <Flow>` page, creating the page when it doesn't exist, one section per screen.
+   - Move each component main the brief created to its seam's 🧩 page, or to `🧩 Shared components` when another seam uses it.
+   - Remove each working page once it is empty, and update the cover's brief links.
+
+   Moving frames within a file keeps their links working, so the tickets' frame links stay valid. Done when no working page is left. Then tell the user the brief is designed, with a link to each flow page.

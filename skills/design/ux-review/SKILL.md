@@ -19,6 +19,8 @@ The issue tracker and UX folder should have been provided to you. If the UX fold
 
 The target is whatever you were given: a Figma page or frames, linked by the user or passed in by the skill that called you. If there's none, ask the user.
 
+Leave out frames on 💡 Future state and 🗄️ Archive pages: they aren't current work.
+
 Before going further, confirm the link resolves and holds at least one frame. A bad link or an empty page should fail here, not inside three parallel sub-agents.
 
 ### 2. Identify the brief source
@@ -53,7 +55,7 @@ Match each item against the frames:
 
 - The Figma link.
 - The paths to `FIGMA_STANDARDS.md` and the glossary, the library file keys, and where the design system docs are, if any.
-- The task: "Report, per frame where relevant, every place the frames break a written standard: cite the standard (file + the rule). Check that components come from the library and are used as the design system docs say, values are bound to library tokens, and layers and components follow the naming rules. Distinguish hard violations (breaks a written standard) from judgement calls. Under 400 words."
+- The task: "Report, per frame where relevant, every place the frames break a written standard: cite the standard (file + the rule). Check that components come from the library and are used as the design system docs say, values are bound to library tokens, and layers and components follow the naming rules. Check the page each frame sits on against File organization: its name and place in the layout, and component mains only on 🧩 pages; ticket and variants working pages are allowed while work is open. Distinguish hard violations (breaks a written standard) from judgement calls. Under 400 words."
 
 **Brief sub-agent prompt** should include:
 

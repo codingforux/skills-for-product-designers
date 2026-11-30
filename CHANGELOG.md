@@ -1,5 +1,15 @@
 # skills-for-product-designers
 
+## 0.9.0
+
+- Page layout is set up from the first page, not only at wrap-up. The `FIGMA_STANDARDS.md` starter has a new **File organization** section, the one place the layout lives: a cover, then one page per flow named `<Seam> / <Flow>`, each seam followed by `💡 <Seam> / Future state` (only when it has something on it) and `🧩 <Seam> components`, with `---` dividers between seams; then `🧩 Shared components`, `📐 Patterns`, `🗄️ Archive / <Seam>` and `🗄️ Archive / Retired components`. Component mains live only on 🧩 pages.
+- **Future state** is new: designs that aren't current and aren't scheduled, each section labelled with why it's there and when it might ship. Specs, builds and reviews ignore it, like the Archive.
+- implement-ux-brief still gives each ticket its own working page while agents design, then, after your go on the last pass, moves the frames onto their flow pages and the new mains onto 🧩 pages.
+- explore-variants names its page `<Seam> / <Flow> variants`, then archives the losers to `🗄️ Archive / <Seam>`, or Future state for an idea you want to keep.
+- wrap-up-figma-file checks the file against File organization and fixes what drifted, instead of keeping its own copy of the layout. It asks what was deferred, so that work goes to Future state.
+- ux-review checks the page each frame sits on and skips Future state and Archive pages; handoff-to-matt-pocock-skills leaves them out of the handoff.
+- **To update**: copy the File organization section from the `FIGMA_STANDARDS.md` starter into your own `FIGMA_STANDARDS.md` (wrap-up offers to do it), or re-run `/setup-codingforux-skills`.
+
 ## 0.8.0
 
 - New skill, `/discovery`, for your own questions, where nobody handed you a PRD: a hunch to check, coworkers or customers to interview, competitors or Mobbin to scan. Adapted from Matt Pocock's `wayfinder`. It charts the question as a **map** on your tracker, whose child tickets are questions: research, pattern scan, interview, task, sketch or grilling. Research and pattern scans run on their own in subagents; the rest you work one per session. Wrap-up writes a **readout** for the people who will act on it, with each finding's evidence and strength, and hands off to `/to-ux-brief` when the answer is a brief. Doc updates you put off, such as persona changes, are listed in the readout to apply later.
