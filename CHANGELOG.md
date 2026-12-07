@@ -1,5 +1,10 @@
 # skills-for-product-designers
 
+## 0.9.1
+
+- to-ux-questionnaire writes a shorter, scannable questionnaire: a one-line purpose, short one-line questions and one-line _why this matters_ notes, with no paragraphs. The "How to answer" section is gone, and a deadline, when you give one, sits in the From/To line.
+- The Context section is now opt-in. The skill asks whether to include it (default no) instead of asking how much the recipients already know.
+
 ## 0.9.0
 
 - Page layout is set up from the first page, not only at wrap-up. The `FIGMA_STANDARDS.md` starter has a new **File organization** section, the one place the layout lives: a cover, then one page per flow named `<Seam> / <Flow>`, each seam followed by `💡 <Seam> / Future state` (only when it has something on it) and `🧩 <Seam> components`, with `---` dividers between seams; then `🧩 Shared components`, `📐 Patterns`, `🗄️ Archive / <Seam>` and `🗄️ Archive / Retired components`. Component mains live only on 🧩 pages.

@@ -12,7 +12,7 @@ The UX folder config (issue tracker, paths) should have been provided to you. If
 
 1. **Gather the open questions.** Read the brief or discovery map (the user passes its link, or it's in the conversation) and every open sub-issue labelled `needs-alignment`. Done when you hold each open question with its context and the decisions waiting on it.
 
-2. **Who is it going to, and how?** Ask, in one exchange, who it's going to (one person or the whole team), how much of the project they already know, how the user will send it (chat, email, a doc) and any deadline. This fixes the tone, the length and how much context it must carry. Done when you know all four.
+2. **Who is it going to, and how?** Ask, in one exchange, who it's going to (one person or the whole team), how the user will send it (chat, email, a doc), any deadline, and whether to include a Context section (default: no). This fixes the tone and the length. Done when you know all four.
 
 3. **Write the questionnaire.** Draft one question per open sub-issue, following the Document structure below. Write it to `to-ux-questionnaire-<slug>.md` in the current directory (slug from the brief) and report the path. Done when the file exists and every open `needs-alignment` sub-issue is covered by a question.
 
@@ -20,23 +20,19 @@ The UX folder config (issue tracker, paths) should have been provided to you. If
 
 ## Document structure
 
-Frame the document as a **discovery questionnaire**: the user lacks context, the team holds it. Order questions most-important-first, since async means you may only get one pass, and group them under `##` headings by theme once there are more than a handful. Write it using the template below.
+Frame the document as a **discovery questionnaire**: the user lacks context, the team holds it. Make it **scannable**: a reader sees every question at a glance and answers in one pass. Each question is a short one-line heading, each _why this matters_ is one line, and background lives in those lines, never in paragraphs. Order questions most-important-first, since async means you may only get one pass, and group them under `##` headings by theme once there are more than a handful. Write it using the template below.
 
 <questionnaire-template>
 
 # <Questionnaire title>
 
-**Purpose:** why this questionnaire exists and the design decisions riding on it.
+**Purpose:** one line naming the design decisions riding on the answers.
 
-**From:** <the user>, **To:** <the recipients>, **How your answers will be used:** <where they go>
+**From:** <the user> · **To:** <the recipients> · **Answers by:** <deadline; omit this field when there is none>
 
 ## Context
 
-One paragraph orienting readers who weren't in the design session. Enough to answer well, not a page.
-
-## How to answer
-
-Deadline and rough effort. Partial answers and "I don't know" are useful: flag anything you're unsure of rather than skipping it.
+Only when the user said yes to it in step 2. Two or three lines orienting readers who weren't in the design session.
 
 ## <Theme heading>
 
