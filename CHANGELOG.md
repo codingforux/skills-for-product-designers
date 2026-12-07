@@ -1,5 +1,10 @@
 # skills-for-product-designers
 
+## 0.9.1
+
+- to-ux-questionnaire writes a shorter, scannable questionnaire: a one-line purpose, short one-line questions and one-line _why this matters_ notes, with no paragraphs. The "How to answer" section is gone, and a deadline, when you give one, sits in the From/To line.
+- The Context section is now opt-in. The skill asks whether to include it (default no) instead of asking how much the recipients already know.
+
 ## 0.9.0
 
 - Page layout is set up from the first page, not only at wrap-up. The `FIGMA_STANDARDS.md` starter has a new **File organization** section, the one place the layout lives: a cover, then one page per flow named `<Seam> / <Flow>`, each seam followed by `💡 <Seam> / Future state` (only when it has something on it) and `🧩 <Seam> components`, with `---` dividers between seams; then `🧩 Shared components`, `📐 Patterns`, `🗄️ Archive / <Seam>` and `🗄️ Archive / Retired components`. Component mains live only on 🧩 pages.
@@ -86,4 +91,4 @@ To migrate, run `/setup-codingforux-skills`: it offers to move `docs/design/` to
 
 ## 0.1.0
 
-First version. Design skills adapted from Matt Pocock's skills: setup-design-skills, grill-prd, to-questionnaire, to-design-brief, to-tickets, implement-design-brief, explore-variants, design-review, figma-writes, agent-retro and ask-ryan. Includes Matt's writing-for-agents unchanged.
+First version. Design skills adapted from Matt Pocock's skills: setup-design-skills, grill-prd, to-questionnaire, to-design-brief, to-ux-tickets, implement-design-brief, explore-variants, design-review, figma-writes, agent-retro and ask-ryan. Includes Matt's writing-for-agents unchanged.
