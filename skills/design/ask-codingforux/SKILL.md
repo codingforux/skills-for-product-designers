@@ -28,7 +28,7 @@ The route most work travels. A PM hands you a PRD and you design it.
    Either way, **`/implement-ux-brief`** builds frames from your library, following `FIGMA_STANDARDS.md` from the start, and at the end of each pass runs **`/ux-review`** and fixes every hard violation itself. What's left for you is the judgement calls and the frames to review, like a pull request. Agents work on one page per ticket; after your go on the last pass, it moves the frames onto the flow pages the File organization layout calls for.
 5. **Optional: handing off to code.** If your team builds with Matt Pocock's engineering skills, run **`/handoff-to-matt-pocock-skills`** in the code repo once every ticket is approved. It reads the brief and the frames and lays out the handoff, then you run his **`/to-spec`** in the same session, followed by his `/to-tickets` and `/implement`. Not using his skills? Skip this step.
 6. **`/wrap-up-figma-file`**, once the project ships. Its Figma file holds everything by then: flows, states, explorations, detached instances. It checks the file's pages against the File organization layout in `FIGMA_STANDARDS.md`, which every skill builds in from the first page, then plans a tidy (fixing what drifted, archiving what didn't ship, moving what was deferred to Future state) and a harvest (which repeated builds become components and how they're built, and which patterns get documented as the way the product solves a problem), walks you through each decision, then applies what you approve. Library proposals and design system entries come back to you to pass on.
-7. **`/agent-retro`**, after a session that went wrong or cost a lot of Figma calls. It suggests fixes to your standards, design system docs, glossary or Figma MCP findings, most serious first, and writes only the ones you approve.
+7. **`/agent-retro`**, after a session that went wrong or cost a lot of Figma calls. It suggests fixes to your standards, design system docs or glossary, most serious first, and writes only the ones you approve.
 
 ### Context hygiene
 
@@ -48,7 +48,7 @@ When nobody handed you a PRD: a hunch to check, coworkers or customers to interv
 
 One model-invoked reference runs *beneath* the other skills whenever the agent reads or writes Figma. Reach for it directly when a **Figma MCP call** is the problem, or let the skills above pull it in. Token rules come from your design system docs and `FIGMA_STANDARDS.md`, not a skill.
 
-- **`/figma-mcp`**: the playbook for reading and changing Figma files safely through the Figma MCP: account, call budget, scope, never publishing the library. How to call each tool stays with Figma's own skills. It also loads your team's Figma MCP findings.
+- **`/figma-mcp`**: the playbook for reading and changing Figma files safely through the Figma MCP: account, call budget, scope, never publishing the library. How to call each tool stays with Figma's own skills.
 
 ## Phase boundaries
 

@@ -63,7 +63,7 @@ You run these yourself:
 | [implement-ux-brief](./skills/design/implement-ux-brief/SKILL.md) | Design the brief in Figma pass by pass with parallel subagents, stopping for your review after each pass. |
 | [handoff-to-matt-pocock-skills](./skills/design/handoff-to-matt-pocock-skills/SKILL.md) | Optional. Hand an approved brief and its Figma frames to Matt Pocock's `/to-spec` for the code side. |
 | [wrap-up-figma-file](./skills/design/wrap-up-figma-file/SKILL.md) | After a project ships, tidy its Figma file and harvest the components and patterns it grew. |
-| [agent-retro](./skills/design/agent-retro/SKILL.md) | Suggest improvements to your standards, docs, glossary or Figma MCP findings after a session. |
+| [agent-retro](./skills/design/agent-retro/SKILL.md) | Suggest improvements to your standards, docs or glossary after a session. |
 | [ask-codingforux](./skills/design/ask-codingforux/SKILL.md) | Ask which skill or flow fits your situation. |
 
 The agent reaches for these on its own (you can also call them directly):

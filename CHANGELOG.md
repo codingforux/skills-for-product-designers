@@ -1,5 +1,9 @@
 # skills-for-product-designers
 
+## 0.9.2
+
+- `FIGMA_MCP_FINDINGS.md` is retired. figma-mcp no longer reads it, agent-retro no longer suggests Figma MCP lessons for it, wrap-up-figma-file no longer looks there for a bridge, and setup-codingforux-skills no longer ships the starter. A copy already in your UX folder is no longer read: delete it, or keep any lesson you still need in your own docs.
+
 ## 0.9.1
 
 - to-ux-questionnaire writes a shorter, scannable questionnaire: a one-line purpose, short one-line questions and one-line _why this matters_ notes, with no paragraphs. The "How to answer" section is gone, and a deadline, when you give one, sits in the From/To line.

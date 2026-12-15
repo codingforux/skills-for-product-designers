@@ -13,7 +13,7 @@ Skills for product design work, from a PM's PRD or your own question to reviewed
 - [implement-ux-brief](./implement-ux-brief/SKILL.md): design the brief in Figma pass by pass with parallel subagents, one per ticket, reviewing each pass and fixing the hard violations before stopping for yours.
 - [handoff-to-matt-pocock-skills](./handoff-to-matt-pocock-skills/SKILL.md): optional. Hand an approved brief and its Figma frames to Matt Pocock's `/to-spec`, for teams that build with his engineering skills.
 - [wrap-up-figma-file](./wrap-up-figma-file/SKILL.md): after a project ships, tidy its Figma file and harvest the components and patterns it grew, so you can keep building on them.
-- [agent-retro](./agent-retro/SKILL.md): after a session, suggest improvements to the standards, design system docs, glossary or Figma MCP findings, and write the ones you approve.
+- [agent-retro](./agent-retro/SKILL.md): after a session, suggest improvements to the standards, design system docs or glossary, and write the ones you approve.
 - [ask-codingforux](./ask-codingforux/SKILL.md): ask which skill or flow fits your situation.
 
 ## Model-invoked

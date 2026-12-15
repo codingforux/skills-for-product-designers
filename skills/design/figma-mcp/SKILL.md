@@ -7,7 +7,7 @@ description: Playbook for working in Figma through the Figma MCP. Use before you
 
 Figma's own skills and tool descriptions govern how to call each tool: batching, validating a write, recovering from an error. This playbook adds what they leave to the team: the account, the **call budget** and the scope. Writes can't be undone with git, so follow it on every Figma job.
 
-Read the UX folder config (written by setup-codingforux-skills) for the Figma account, the library file keys, and where design files go. Read `FIGMA_MCP_FINDINGS.md` in the UX folder too, if it exists: this team's own lessons about the Figma MCP. Which tokens to use is the design system docs' and `FIGMA_STANDARDS.md`'s call, not this skill's.
+Read the UX folder config (written by setup-codingforux-skills) for the Figma account, the library file keys, and where design files go. Which tokens to use is the design system docs' and `FIGMA_STANDARDS.md`'s call, not this skill's.
 
 When you hand the work to another agent, name this skill instead of restating it, and add the account and the file keys.
 
