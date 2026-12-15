@@ -160,7 +160,6 @@ Then write the UX folder files using the seed templates in this skill folder as 
 - [FIGMA_STANDARDS.md](./FIGMA_STANDARDS.md): starter Figma standards
 - [glossary.md](./glossary.md): starter glossary
 - [DESIGN_SYSTEM.md](./DESIGN_SYSTEM.md): starter design system docs, only when the team has none
-- [FIGMA_MCP_FINDINGS.md](./FIGMA_MCP_FINDINGS.md): starter Figma MCP findings, empty until agent-retro adds to it
 - [persona.md](./persona.md): one persona, plus the `personas/index.md` format
 
 For "other" issue trackers, write `issue-tracker.md` from scratch using the user's description. On GitHub or GitLab, create each label from `labels.md` that the tracker doesn't have yet (`gh label create <name>` / `glab label create <name>`), so the other skills can apply them.

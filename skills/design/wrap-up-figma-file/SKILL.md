@@ -42,7 +42,7 @@ The inventory and the plan are working files for this run only: they go stale as
 3. **Pick the models and the read path.**
    - **Models**: ask the user which model to use for each subagent type: inventory, tidy, build, pattern and check agents. Recommend a fast model for inventory and check agents, which read and summarise, and the most capable one for build agents, which make the component decisions in Figma. Use what they pick for the whole run.
    - **Read path**: one of
-     - **A Figma MCP bridge** (a plugin in the Figma desktop app, outside the call limit), when the config or `FIGMA_MCP_FINDINGS.md` names one or the user says one is connected. Ask once when neither says.
+     - **A Figma MCP bridge** (a plugin in the Figma desktop app, outside the call limit), when the config names one or the user says one is connected. Ask once when neither says.
      - **The Figma MCP** otherwise: every subagent's calls count against the plan's call limit. From one metadata read of the page list, estimate the whole job's calls and tell the user; past the limit, agree which pages to do now and which next time.
 
 4. **Inventory.** Start one **inventory agent** per page. Each reads its page lean (scripts that return ids, names and counts, split by section when a page is too big for one call), writes `inventory/<page>.md` in the scratch folder, and reports one line. Each records, by node id:
