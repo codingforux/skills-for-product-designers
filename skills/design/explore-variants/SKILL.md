@@ -5,6 +5,9 @@ description: Make several radically different variants of a design in Figma to a
 
 # Explore Variants
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
+
 A variant set is **throwaway frames that answer one question**: what should this look like? They sit side by side on one page; the user compares them, picks one (or steals bits from each), and the rest are archived.
 
 The UX folder config should have been provided to you. If not, tell the user to run `/setup-codingforux-skills`.

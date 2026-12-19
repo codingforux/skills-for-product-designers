@@ -4,6 +4,8 @@ description: Gather a brief's or discovery map's open needs-alignment questions 
 disable-model-invocation: true
 ---
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
 Turn the questions only your team can answer into a **questionnaire**: one Markdown message the user sends to the people who can answer them (the PM, engineering, anyone else), who may never open the tracker. They hold knowledge the user lacks; the questionnaire pulls it out of them. The user sends it; you never contact anyone.
 
 The UX folder config (issue tracker, paths) should have been provided to you. If not, tell the user to run `/setup-codingforux-skills`.

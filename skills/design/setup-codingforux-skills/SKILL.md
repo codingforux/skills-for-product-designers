@@ -6,7 +6,10 @@ disable-model-invocation: true
 
 # Setup UX skills
 
-Scaffold the per-product configuration that the UX skills assume:
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
+
+For an existing Paperbase setup, confirm the space, document locations and tracker mapping with the user. Preserve the mapping in the project instructions and config. Apply the following scaffolding only to missing, file-based inputs.
 
 - **UX folder**: where the config, standards, glossary and personas live (always `docs/ux/`)
 - **Issue tracker**: where briefs, parked questions and tickets live (GitHub by default; local markdown is also supported out of the box)

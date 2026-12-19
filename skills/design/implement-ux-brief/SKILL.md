@@ -4,6 +4,8 @@ description: "Design a brief in Figma from its tickets, pass by pass, using para
 disable-model-invocation: true
 ---
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
 You have been given a UX brief. It should have tickets as sub-issues, describing how to design it. A brief small enough to be one slice may have none: then design it yourself, as a single UX agent would.
 
 The goal is the whole brief designed in one Figma file, through the Figma MCP, one **pass** at a time: each ticket's Pass section says which pass it's in, and the user reviews every pass before the next one opens.

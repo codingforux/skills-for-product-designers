@@ -6,6 +6,9 @@ disable-model-invocation: true
 
 # To Tickets
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
+
 Break a UX brief into a set of **tickets**: thin vertical slices, each declaring the tickets that **block** it.
 
 The issue tracker, triage label vocabulary and UX folder should have been provided to you. If not, tell the user to run `/setup-codingforux-skills`.

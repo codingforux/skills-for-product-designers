@@ -3,6 +3,8 @@ name: ux-review
 description: "Review Figma frames along three axes: System (do they follow this product's documented standards and library?), Brief (do they deliver the ticket's or brief's user stories and requirements?) and Completeness (are the states and edge cases designed?). Runs the three reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a Figma page, frames, or work in progress against a ticket or brief."
 ---
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
 Three-axis review of the Figma frames the user supplies:
 
 - **System**: do the frames follow `FIGMA_STANDARDS.md`, the library and its tokens, the design system docs, and the naming rules?
@@ -35,7 +37,7 @@ For a ticket, also fetch its parent brief: the ticket lists which user stories a
 
 ### 3. Identify the standards sources
 
-From the UX folder: `FIGMA_STANDARDS.md`, the glossary, the library file keys in the config, and the design system docs, if any.
+Read the configured Figma standards and glossary, the library file keys in the config and the design system docs, if any. Use `FIGMA_STANDARDS.md` and the glossary in the UX folder for file-based projects.
 
 On top of those, the Completeness axis always carries the **completeness baseline** below. Where `FIGMA_STANDARDS.md` or the brief requires a state, a missing one is a hard violation; otherwise each gap is a judgement call.
 
@@ -54,8 +56,8 @@ Match each item against the frames:
 **System sub-agent prompt** should include:
 
 - The Figma link.
-- The paths to `FIGMA_STANDARDS.md` and the glossary, the library file keys, and where the design system docs are, if any.
-- The task: "Report, per frame where relevant, every place the frames break a written standard: cite the standard (file + the rule). Check that components come from the library and are used as the design system docs say, values are bound to library tokens, and layers and components follow the naming rules. Check the page each frame sits on against File organization: its name and place in the layout, and component mains only on 🧩 pages; ticket and variants working pages are allowed while work is open. Distinguish hard violations (breaks a written standard) from judgement calls. Under 400 words."
+- The page links or paths for the Figma standards and glossary, the library file keys, and where the design system docs are, if any.
+- The task: "Report, per frame where relevant, every place the frames break a written standard: cite the standard (page or file and the rule). Check that components come from the library and are used as the design system docs say, values are bound to library tokens, and layers and components follow the naming rules. Check the page each frame sits on against File organization: its name and place in the layout, and component mains only on 🧩 pages; ticket and variants working pages are allowed while work is open. Distinguish hard violations (breaks a written standard) from judgement calls. Under 400 words."
 
 **Brief sub-agent prompt** should include:
 
@@ -66,7 +68,7 @@ Match each item against the frames:
 **Completeness sub-agent prompt** should include:
 
 - The Figma link.
-- The fetched ticket and brief, and the paths to `FIGMA_STANDARDS.md` and the glossary.
+- The fetched ticket and brief, and the page links or paths for the Figma standards and glossary.
 - **The completeness baseline from step 3** pasted in full, with its two rules (the sub-agent has no other access to it).
 - The task: "Report each baseline item that is missing or thin, per frame where relevant. Mark each finding hard violation or judgement call by the baseline's rules. Under 400 words."
 

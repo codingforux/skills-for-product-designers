@@ -6,6 +6,9 @@ disable-model-invocation: true
 
 # Handoff to Matt Pocock skills
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
+
 Optional, for teams that build with Matt Pocock's engineering skills (the `mattpocock-skills` plugin). Nothing else in this plugin needs it.
 
 This skill writes the **handoff**: the UX brief and its approved Figma design, laid out in the conversation for his skills to pick up. His `/to-spec` synthesises the conversation without interviewing anyone, so the handoff is its only view of the design: whatever is missing from it never reaches the code.

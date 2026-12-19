@@ -6,6 +6,9 @@ disable-model-invocation: true
 
 # Wrap up Figma file
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
+
 A project just shipped and its Figma file holds everything: flows, error states, explorations, new components and patterns, and instances detached in the rush to finish. This is the file's **retro**, with two jobs:
 
 - **Tidy**: organise the file so that, months from now, designers can find any shipped screen, state or decision.

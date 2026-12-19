@@ -4,6 +4,8 @@ description: Chart your own question (a hunch, research, people to interview) as
 disable-model-invocation: true
 ---
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
 Discovery starts from the user's own question, with no PRD: a hunch to check, how people work, how other products solve a problem. Chart the way from that question to a **destination** as a **map** on the issue tracker, work its **tickets** (each one a question), then write the **readout**.
 
 The UX folder config (issue tracker, labels, paths) should have been provided to you. If not, tell the user to run `/setup-codingforux-skills`.

@@ -6,6 +6,9 @@ disable-model-invocation: true
 
 # Ask codingforux
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
+
 You don't remember every skill, so ask.
 
 A **flow** is a path through the skills. Most paths run along one **main flow**: a PM's PRD in, a handed-off design out. The **discovery flow** starts from your own question instead, and can join the main flow at the brief. Everything else is standalone, or a discipline that runs underneath.

@@ -4,6 +4,8 @@ description: "Turn the current conversation into a UX brief and publish it to th
 disable-model-invocation: true
 ---
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
 This skill takes the current conversation context and produces a UX brief. Do NOT interview the user; just synthesize what you already know.
 
 The issue tracker, triage label vocabulary and UX folder should have been provided to you. If not, tell the user to run `/setup-codingforux-skills`.

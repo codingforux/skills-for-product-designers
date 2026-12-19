@@ -4,6 +4,8 @@ description: "Conduct a retrospective on an agent design session."
 disable-model-invocation: true
 ---
 
+If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.
+
 The user has asked for a **retrospective**. You are suggesting improvements to the UX agent's **environment** to improve future runs.
 
 ## Steps
