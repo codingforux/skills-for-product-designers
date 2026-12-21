@@ -1,6 +1,7 @@
 ---
 name: explore-variants
 description: Make several radically different variants of a design in Figma to answer "what should this look like?". Use when the user wants options or variations for a frame, screen or flow before committing, such as a happy path waiting for review.
+disable-model-invocation: true
 ---
 
 # Explore Variants

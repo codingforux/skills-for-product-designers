@@ -1,3 +1,5 @@
 interface:
   display_name: "Explore Variants"
   short_description: "Explore design variations in Figma"
+policy:
+  allow_implicit_invocation: false

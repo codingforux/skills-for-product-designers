@@ -12,7 +12,7 @@ Most work runs along one main flow, from a PRD in to a handed-off design out:
 2. **`/to-ux-questionnaire`** gathers those parked questions into one message for you to send, then records the answers when they come back.
 3. **`/to-ux-brief`** writes the UX brief from the conversation and publishes it to your issue tracker.
 4. **`/to-ux-tickets`** splits a bigger brief into thin slices, each one you can design, review and hand off on its own, and groups them into passes with your review after each.
-5. **`/implement-ux-brief`** designs the brief in Figma from your library, one pass at a time and one UX agent per ticket. At the end of each pass it runs **`ux-review`**, fixes the hard violations itself and stops. You review what's left, like a pull request, then say go for the next pass.
+5. **`/implement-ux-brief`** designs the brief in Figma from your library, one pass at a time and one UX agent per ticket. At the end of each pass it checks the frames, fixes hard violations and stops. Run **`/ux-review`** for a separate review. You review what's left, like a pull request, then say go for the next pass.
 6. Optional: **`/handoff-to-matt-pocock-skills`** hands the approved design to Matt Pocock's engineering skills, so his `/to-spec` writes the code spec from your brief and frames. Skip it if your team doesn't use his skills.
 7. **`/wrap-up-figma-file`** tidies the project's Figma file once it ships, and harvests the components and patterns it grew so you can keep building on them.
 8. **`/agent-retro`** suggests fixes to your standards and docs after a session that went wrong, and writes only the ones you approve.
@@ -65,13 +65,13 @@ You run these yourself:
 | [wrap-up-figma-file](./skills/design/wrap-up-figma-file/SKILL.md) | After a project ships, tidy its Figma file and harvest the components and patterns it grew. |
 | [agent-retro](./skills/design/agent-retro/SKILL.md) | Suggest improvements to your standards, docs or glossary after a session. |
 | [ask-codingforux](./skills/design/ask-codingforux/SKILL.md) | Ask which skill or flow fits your situation. |
+| [explore-variants](./skills/design/explore-variants/SKILL.md) | Lay out several radically different variants in Figma, to pick a direction. |
+| [ux-review](./skills/design/ux-review/SKILL.md) | Review Figma frames on three axes: System, Brief and Completeness. |
 
-The agent reaches for these on its own (you can also call them directly):
+The agent can also use this skill automatically.
 
 | Skill | What it does |
 | --- | --- |
-| [explore-variants](./skills/design/explore-variants/SKILL.md) | Lay out several radically different variants in Figma, to pick a direction. |
-| [ux-review](./skills/design/ux-review/SKILL.md) | Review Figma frames on three axes: System, Brief and Completeness. |
 | [figma-mcp](./skills/design/figma-mcp/SKILL.md) | The playbook for reading and writing Figma safely through the Figma MCP. |
 
 ### Productivity

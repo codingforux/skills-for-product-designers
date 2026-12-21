@@ -60,7 +60,7 @@ Type: <type>
 | `pattern-scan` | The question is how other products solve the same problem | A subagent follows [PATTERN-SCAN.md](PATTERN-SCAN.md) |
 | `interview` | The answer is in a coworker's or customer's experience | With the user, over two sessions: [INTERVIEW.md](INTERVIEW.md) |
 | `task` | Legwork blocks a question: a data pull, an export, getting access | Do it where your tools reach. Otherwise give the user a checklist they can follow in a tool they have never opened, asking for aggregates (counts, rates, top tens). The finding records what was done and the facts later tickets need |
-| `sketch` | "What could it look like?" is the question | Make something rough to react to: in Figma, call the Skill tool with "explore-variants"; outside it, a wireframe. The finding is the user's reaction and what it ruled out, linking the sketch |
+| `sketch` | "What could it look like?" is the question | Make a rough sketch in Figma or a wireframe elsewhere. Leave `/explore-variants` for the user to invoke. The finding is the user's reaction and what it ruled out, linking the sketch |
 | `grilling` | Only the user can decide | Grill the user until they confirm an answer. The finding is the decision and its reasons |
 
 A short question someone else can answer in writing is parked as a `needs-alignment` child of the map, for the user to send with `/to-ux-questionnaire`. Choose an interview when you want someone's experience rather than a fact.

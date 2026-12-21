@@ -1,6 +1,7 @@
 ---
 name: ux-review
 description: "Review Figma frames along three axes: System (do they follow this product's documented standards and library?), Brief (do they deliver the ticket's or brief's user stories and requirements?) and Completeness (are the states and edge cases designed?). Runs the three reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a Figma page, frames, or work in progress against a ticket or brief."
+disable-model-invocation: true
 ---
 
 If the project uses Paperbase, read [Paperbase sources](../paperbase.md) relative to this skill’s real directory first. Configured pages and work orders replace the corresponding file and tracker defaults below.

@@ -1,3 +1,5 @@
 interface:
   display_name: "UX Review"
   short_description: "Review frames on system, brief and completeness"
+policy:
+  allow_implicit_invocation: false

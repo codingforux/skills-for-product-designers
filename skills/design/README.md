@@ -15,9 +15,9 @@ Skills for product design work, from a PM's PRD or your own question to reviewed
 - [wrap-up-figma-file](./wrap-up-figma-file/SKILL.md): after a project ships, tidy its Figma file and harvest the components and patterns it grew, so you can keep building on them.
 - [agent-retro](./agent-retro/SKILL.md): after a session, suggest improvements to the standards, design system docs or glossary, and write the ones you approve.
 - [ask-codingforux](./ask-codingforux/SKILL.md): ask which skill or flow fits your situation.
+- [explore-variants](./explore-variants/SKILL.md): several radically different variants of a design in Figma, to pick a direction.
+- [ux-review](./ux-review/SKILL.md): review Figma frames on three axes: System, Brief and Completeness.
 
 ## Model-invoked
 
-- [explore-variants](./explore-variants/SKILL.md): several radically different variants of a design in Figma, to pick a direction.
-- [ux-review](./ux-review/SKILL.md): review Figma frames on three axes: System, Brief and Completeness.
 - [figma-mcp](./figma-mcp/SKILL.md): the playbook for reading and writing Figma through the Figma MCP.

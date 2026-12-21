@@ -33,7 +33,7 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 
 5. If a finished ticket changes the **frontier**, kick off more **UX agents** on the newly unblocked tickets in the current pass.
 
-6. Once every agent ticket in the current pass is designed, call the Skill tool with "ux-review" on the pass, passing the frame links from its tickets. Fix every hard violation in a single **UX agent**, and re-run the review until it reports none.
+6. Once every agent ticket in the current pass is designed, check the frames against the brief and Figma standards. Fix hard violations and recheck the affected frames. Leave the separate `/ux-review` skill for the user to invoke.
 
 7. Hand the user the pass's frame links and the judgement calls to review, like a pull request, then **stop**. List any `ready-for-designer` tickets still open and what they block, and name the tickets the next pass holds. The user reviews, explores variations if they want (the explore-variants skill), closes each ticket they approve, and gives the go: saying go in this session, or running `/implement-ux-brief` again, takes you back to step 3. A ticket they leave open keeps blocking its dependents. Figma's version history is the record: write no findings file.
 
